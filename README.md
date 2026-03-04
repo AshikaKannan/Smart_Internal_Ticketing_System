@@ -47,7 +47,7 @@ Tickets
 
 📷 Screenshots
 
-(Add screenshots here)
+![Dashboard](SITS.png)
 
 🎯 Business Impact
 
