@@ -45,10 +45,6 @@ Departments
 
 Tickets
 
-📷 Screenshots
-
-![Dashboard](SITS.png)
-
 🎯 Business Impact
 
 Streamlines internal support operations
